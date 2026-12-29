@@ -22,7 +22,7 @@ An AI-powered multi-agent research application that searches the web, summarizes
 
 1. Clone this repository:
 
-   `git clone YOUR_GITHUB_REPOSITORY_URL`
+   git clone https://github.com/samriddhisingh495/AI-Research-Assistant.git
 
 2. Navigate to the project folder:
 
